@@ -1,12 +1,17 @@
 {
     "id": 95764848,
     "name": "Mizureta",
-    "author": "Dutchiee",
-    "creators": ["Dutchiee"],
+    "author": "dutchiee",
+    "creators": ["dutchiee"],
     "verifier": "Bahgel",
     "verification": "https://www.youtube.com/watch?v=mPNj5rbWx_U",
     "percentToQualify": 67,
     "password": "Ohio",
     "records": [
+          {   "user": "BarneyDaHknDino",
+            "link": "https://youtu.be/9n5xsduPeIM",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
